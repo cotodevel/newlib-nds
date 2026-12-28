@@ -1,4 +1,4 @@
-#ifdef ARM9
+#if defined(ARM9) || defined(ARM7ENABLESPRINTF)
 /*
   This is a version (aka dlmalloc) of malloc/free/realloc written by
   Doug Lea and released to the public domain, as explained at
