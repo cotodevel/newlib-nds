@@ -1,4 +1,4 @@
-#ifdef ARM9
+#if defined(ARM9) || defined(ARM7ENABLESPRINTF)
 
 /*
  * Copyright (c) 1990 The Regents of the University of California.
